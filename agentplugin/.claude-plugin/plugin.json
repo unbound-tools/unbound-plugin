@@ -1,15 +1,15 @@
 {
-  "name": "lifedb",
-  "version": "0.3.4",
-  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in your LifeDB.",
-  "author": { "name": "LifeDB" },
+  "name": "unbound",
+  "version": "0.4.0",
+  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound.",
+  "author": { "name": "Unbound" },
   "license": "MIT",
-  "keywords": ["lifedb", "personal data", "mcp"],
+  "keywords": ["unbound", "personal data", "mcp"],
   "userConfig": {
-    "lifedb_url": {
+    "unbound_url": {
       "type": "string",
-      "title": "Your LifeDB MCP address",
-      "description": "Copy it from Agents → Connect your assistant in LifeDB. It starts with https:// unless LifeDB runs on this computer, and ends in /mcp.",
+      "title": "Your Unbound address for assistants",
+      "description": "Copy it from Agents → Connect your assistant in Unbound. It starts with https:// unless Unbound runs on this computer, and ends in /mcp.",
       "required": true
     }
   }

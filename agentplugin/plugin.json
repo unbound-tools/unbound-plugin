@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "lifedb",
-  "version": "0.3.4",
-  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in your LifeDB.",
-  "author": { "name": "LifeDB" },
+  "name": "unbound",
+  "version": "0.4.0",
+  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound.",
+  "author": { "name": "Unbound" },
   "license": "MIT",
-  "keywords": ["lifedb", "personal data", "mcp"]
+  "keywords": ["unbound", "personal data", "mcp"]
 }

@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "lifedb": {
+    "unbound": {
       "type": "streamable-http",
-      "url": "https://lifedb.invalid/mcp"
+      "url": "https://unbound.invalid/mcp"
     }
   }
 }

@@ -10,4 +10,4 @@ Do not open a public issue for a security problem, and do not include anyone's p
 
 This repository holds only the plugin's text files: its manifests, its MCP server setting, and its instructions for assistants. A problem in the instructions that could make an assistant reveal, send, or change data counts, as does anything in these files that should not be public.
 
-A problem in a LifeDB server, or in Claude Code or Codex, belongs to whoever makes that software.
+A problem in an Unbound server, or in Claude Code or Codex, belongs to whoever makes that software.
