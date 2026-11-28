@@ -2,8 +2,6 @@
 
 This plugin lets an AI assistant answer questions about your own messages, conversations, contacts, calendar, documents, and attachments in your Unbound, such as "When is dinner with Sam?" or "What did Riley send me about the lease?".
 
-Unbound runs on LifeDB, so the assistant's Unbound tools, and the pages that it opens to sign in, may call it LifeDB.
-
 It works with Claude Code, Codex, and Gemini CLI, the assistants that run in a terminal on your computer. It was tested with Claude Code 2.1.319, Codex 0.166.0, and Gemini CLI 0.71.1.
 
 ## Before You Start

@@ -7,7 +7,7 @@ description: Answer questions about the person's own messages, conversations, co
 
 Unbound holds the person's own data, gathered from the sources that they connected to it: messages and the conversations that hold them, contacts (people and their addresses, such as an email address or a phone number), calendar events, documents, and the attachments of messages. It also holds the shares that other people gave the person, which this assistant reads only when the person lets it. Most Unbound tools only read. Three tools write, and Unbound lists them only when the person gave this assistant write access in Unbound. Reading is the default: write only when the person asks for that change in this conversation. What you write becomes the person's data, which everyone whose access covers it sees.
 
-Unbound's tools, their descriptions, and their answers call it LifeDB, the engine that Unbound runs on. LifeDB and Unbound name the same thing: the person's own Unbound. Call it Unbound when you talk to the person.
+Unbound runs on an engine called LifeDB, and an answer can name it. LifeDB and Unbound name the same thing: the person's own Unbound. Call it Unbound when you talk to the person.
 
 Search Unbound when a question concerns what the person said, received, planned, or knows. Do not answer such a question from memory or from the web.
 
