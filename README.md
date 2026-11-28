@@ -4,17 +4,17 @@ This plugin lets an AI assistant answer questions about your own messages, conve
 
 Unbound runs on LifeDB, so the assistant's Unbound tools, and the pages that it opens to sign in, may call it LifeDB.
 
-It works with Claude Code and Codex, the assistants that run in a terminal on your computer. It was tested with Claude Code 2.1.319 and Codex 0.166.0.
+It works with Claude Code, Codex, and Gemini CLI, the assistants that run in a terminal on your computer. It was tested with Claude Code 2.1.319, Codex 0.166.0, and Gemini CLI 0.71.1.
 
 ## Before You Start
 
 You need three things:
 
-- Claude Code or Codex, installed on your computer, and signed in to your account with its maker.
+- Claude Code, Codex, or Gemini CLI, installed on your computer, and signed in to your account with its maker. Gemini CLI works only with a Gemini Enterprise licence or a paid Gemini API key.
 - An Unbound account. Whoever runs your Unbound invites you to it.
-- Your Unbound address for assistants. In Unbound, open **Agents**. Under **Connect your assistant**, or **Connect another assistant**, choose **Show the steps** beside Claude Code or Codex, and copy the address for assistants that the steps show. It starts with `https://` and ends in `/mcp`.
+- Your Unbound address for assistants. In Unbound, open **Agents**. Under **Connect your assistant**, or **Connect another assistant**, choose **Show the steps** beside Claude Code, Codex, or Gemini CLI, and copy the address for assistants that the steps show. It starts with `https://` and ends in `/mcp`.
 
-In each command below, replace `<your Unbound address>` with that address, and keep the quotes around it. The plugin cannot check the address for you, so use only the one that Unbound shows.
+In each command below that holds `<your Unbound address>`, replace it with that address, and keep the quotes around it. The plugin cannot check the address for you, so use only the one that Unbound shows.
 
 Before you connect, know that what the assistant reads from Unbound becomes part of your conversation with it, which the assistant's maker processes. [Where Your Data Lives](#where-your-data-lives) says more.
 
@@ -46,6 +46,18 @@ If the browser does not open, copy the address that the command prints into your
 
 The plugin gives Codex the instructions for using Unbound. The last command tells Codex your Unbound address, because a Codex plugin cannot ask for it.
 
+## Install in Gemini CLI
+
+Paste this into your terminal:
+
+```sh
+gemini extensions install https://github.com/unbound-tools/unbound-plugin
+```
+
+When it asks for the Unbound address, paste your Unbound address for assistants. Then start Gemini CLI and run `/mcp auth unbound`. Your browser opens on an Unbound page. Check that the address in the browser's address bar is your Unbound's, then sign in, check what the assistant may see, and choose **Allow**. Then ask Gemini CLI a question about your messages or calendar.
+
+To change the address later, run `gemini extensions config unbound UNBOUND_URL`.
+
 ## What It Does
 
 The plugin holds two things, and nothing else:
@@ -70,7 +82,7 @@ The assistant only reads unless Unbound gives it write access or a power to mana
 
 Your data is stored in your Unbound. The plugin sends the assistant's questions only to the Unbound address that you gave it.
 
-What the assistant reads from Unbound becomes part of your conversation with it. The assistant's maker processes that conversation, as it does everything else that you ask: Anthropic for Claude Code, and OpenAI for Codex. Their own terms and settings apply to it.
+What the assistant reads from Unbound becomes part of your conversation with it. The assistant's maker processes that conversation, as it does everything else that you ask: Anthropic for Claude Code, OpenAI for Codex, and Google for Gemini CLI. Their own terms and settings apply to it.
 
 ## Remove It
 
@@ -93,6 +105,12 @@ codex plugin remove unbound@unbound
 codex plugin marketplace remove unbound
 ```
 
+From Gemini CLI, paste this line:
+
+```sh
+gemini extensions uninstall unbound
+```
+
 Revoking access does not remove what the assistant already read into your past conversations with it. Delete those conversations in the assistant if you want them gone.
 
 ## Security
@@ -103,4 +121,4 @@ To report a security problem, read [SECURITY.md](SECURITY.md).
 
 The plugin is available under the MIT licence, in [LICENSE](LICENSE). It comes without warranty.
 
-Claude Code belongs to Anthropic, and Codex belongs to OpenAI. Neither makes nor endorses this plugin.
+Claude Code belongs to Anthropic, Codex belongs to OpenAI, and Gemini CLI belongs to Google. None of them makes or endorses this plugin.

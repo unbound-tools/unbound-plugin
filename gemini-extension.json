@@ -1,0 +1,19 @@
+{
+  "name": "unbound",
+  "version": "0.5.0",
+  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound.",
+  "contextFileName": "agentplugin/skills/unbound/SKILL.md",
+  "settings": [
+    {
+      "name": "Unbound address",
+      "description": "Your Unbound address for assistants. Copy it from Agents → Connect your assistant in Unbound. It starts with https:// unless Unbound runs on this computer, and ends in /mcp.",
+      "envVar": "UNBOUND_URL"
+    }
+  ],
+  "mcpServers": {
+    "unbound": {
+      "type": "http",
+      "url": "${UNBOUND_URL}"
+    }
+  }
+}
