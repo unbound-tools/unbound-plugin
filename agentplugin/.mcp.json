@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "lifedb": {
+    "unbound": {
       "type": "http",
-      "url": "${user_config.lifedb_url}"
+      "url": "${user_config.unbound_url}"
     }
   }
 }
