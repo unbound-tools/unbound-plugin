@@ -1,6 +1,6 @@
 {
   "name": "unbound",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound.",
   "author": { "name": "Unbound" },
   "license": "MIT",
