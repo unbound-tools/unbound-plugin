@@ -1,7 +1,7 @@
 {
   "name": "unbound",
-  "version": "0.5.1",
-  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound.",
+  "version": "0.6.0",
+  "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound, and run workflows such as a weekly review or meeting prep.",
   "author": { "name": "Unbound" },
   "license": "MIT",
   "keywords": ["unbound", "personal data", "mcp"],
