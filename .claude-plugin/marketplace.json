@@ -6,7 +6,7 @@
     {
       "name": "unbound",
       "source": "./agentplugin",
-      "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound."
+      "description": "Ask your agent about your own messages, conversations, contacts, calendar, documents, and attachments in Unbound, and run workflows such as a weekly review or meeting prep."
     }
   ]
 }

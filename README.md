@@ -9,7 +9,7 @@ It works with Claude Code, Codex, and Gemini CLI, the assistants that run in a t
 You need three things:
 
 - Claude Code, Codex, or Gemini CLI, installed on your computer, and signed in to your account with its maker. Gemini CLI works only with a Gemini Enterprise licence or a paid Gemini API key.
-- An Unbound account. Whoever runs your Unbound invites you to it.
+- An Unbound account. Whoever runs your Unbound invites you to it. If nobody runs one for you, join the waitlist at unbound.tools, and Unbound writes when there's room for you.
 - Your Unbound address for assistants. In Unbound, open **Agents**. Under **Connect your assistant**, or **Connect another assistant**, choose **Show the steps** beside Claude Code, Codex, or Gemini CLI, and copy the address for assistants that the steps show. It starts with `https://` and ends in `/mcp`.
 
 In each command below that holds `<your Unbound address>`, replace it with that address, and keep the quotes around it. The plugin cannot check the address for you, so use only the one that Unbound shows.
